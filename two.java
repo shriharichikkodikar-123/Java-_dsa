@@ -1,12 +1,19 @@
-// Source code is decompiled from a .class file usdecompiler (from Intellij IDEA).
-import java.util.*;
+
 
 public class two {
-   public static void main(String[] args) {
-     Scanner sc = new Scanner(System.in);
-     int a = sc.nextInt();
-     int b = sc.nextInt();
-     int sum = a + b;
-     System.out.println(sum);
-   }
+    public static void main(String[] args) {
+
+        int i = 12;
+
+        while (i <= 10) {
+            System.out.println(i);
+            i++;
+        }
+
+        do {
+            System.out.println(i);
+            i++;
+        } while (i <= 10);
+
+    }
 }

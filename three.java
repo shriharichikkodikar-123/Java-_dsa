@@ -1,13 +1,13 @@
-import java.util.*;
-public class three {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int age =sc.nextInt();
-        if (age>18){
-            System.out.println("You are eligible for voting");
-        }
-        else {
-            System.out.println("not eligible:");
-        }
-    }
+
+import java.util.Scanner;
+class three {
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+     int i = sc.nextInt();
+     int sum = 0;
+     for (int j = 1; j <= i; j++) {
+         sum += j;
+     }
+    System.out.println("sum: " + sum);
+}
 }
